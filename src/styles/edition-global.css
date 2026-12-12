@@ -6,6 +6,7 @@
   position: relative;
   z-index: 10;
 }
+
 .edition-page-root .common-badge {
   display: inline-block;
   padding: 0.5rem 1.2rem;
@@ -20,6 +21,7 @@
   margin-bottom: 1.5rem;
   backdrop-filter: blur(10px);
 }
+
 .edition-page-root .common-title {
   font-family: "Poppins", sans-serif;
   font-size: 3.5rem;
@@ -29,34 +31,37 @@
   margin-bottom: 0.8rem;
   line-height: 1.1;
 }
+
 .edition-page-root .common-gradient-text {
-  background: linear-gradient(
-    90deg,
-    #fcb216 0%,
-    #e85d24 35%,
-    #d91b57 70%,
-    #63205f 100%
-  );
+  background: linear-gradient(90deg,
+      #fcb216 0%,
+      #e85d24 35%,
+      #d91b57 70%,
+      #63205f 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
 .edition-page-root .common-subtitle {
   font-size: 1rem;
   color: #b0b0b0;
   max-width: 620px;
   line-height: 1.6;
 }
+
 @media (max-width: 768px) {
   .edition-page-root .common-title {
     font-size: 2rem;
     letter-spacing: -0.5px;
   }
+
   .edition-page-root .common-subtitle {
     font-size: 0.85rem;
     padding: 0 1rem;
   }
 }
+
 @media (max-width: 480px) {
   .edition-page-root .common-title {
     font-size: 1.6rem;
@@ -65,51 +70,58 @@
 
 /* 01. OVERVIEW AND STATS SECTION */
 .ep-overview {
-  --brand-gradient: linear-gradient(
-    90deg,
-    #fcb216 0%,
-    #e85d24 35%,
-    #d91b57 70%,
-    #63205f 100%
-  );
+  --brand-gradient: linear-gradient(90deg,
+      #fcb216 0%,
+      #e85d24 35%,
+      #d91b57 70%,
+      #63205f 100%);
   --text-white: #ffffff;
   --text-gray: #b0b0b0;
 }
+
 .ep-overview .about-section {
   padding: 100px 1rem;
   position: relative;
   overflow: hidden;
   background-color: #0f0f0f;
 }
+
 .ep-overview .container {
   max-width: 1200px;
   margin: 0 auto;
   position: relative;
   z-index: 1;
 }
+
 .ep-overview .row {
   display: flex;
   flex-wrap: wrap;
   margin: 0 -15px;
   align-items: center;
 }
+
 .ep-overview .col-left,
 .ep-overview .col-right {
   padding: 0 15px;
   width: 100%;
 }
+
 @media (min-width: 992px) {
+
   .ep-overview .col-left,
   .ep-overview .col-right {
     width: 50%;
   }
+
   .ep-overview .col-left {
     margin-bottom: 0;
   }
 }
+
 .ep-overview .col-left {
   margin-bottom: 3rem;
 }
+
 .ep-overview .about-subtitle {
   font-family: "Poppins", sans-serif;
   font-size: 1.2rem;
@@ -119,6 +131,7 @@
   margin-bottom: 10px;
   text-transform: uppercase;
 }
+
 .ep-overview .about-title {
   font-family: "Poppins", sans-serif;
   font-size: 4rem;
@@ -127,26 +140,31 @@
   color: var(--text-white);
   margin-bottom: 30px;
 }
+
 .ep-overview .gradient-text {
   background: var(--brand-gradient);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
 .ep-overview .big-glitch {
   display: inline-block;
   transition: transform 0.3s ease;
 }
+
 .ep-overview .big-glitch:hover {
   transform: scale(1.02) skewX(-5deg);
   text-shadow: 2px 2px 0px #fcb216;
 }
+
 .ep-overview .decoration-line {
   width: 100px;
   height: 6px;
   background: var(--brand-gradient);
   border-radius: 3px;
 }
+
 .ep-overview .glass-pane {
   position: relative;
   background: rgba(255, 255, 255, 0.03);
@@ -158,6 +176,7 @@
   box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
   transform: translate3d(0, 0, 0);
 }
+
 .ep-overview .about-text {
   font-family: "Poppins", sans-serif;
   font-size: 1.1rem;
@@ -165,22 +184,27 @@
   line-height: 1.8;
   margin-bottom: 20px;
 }
+
 .ep-overview .about-text strong {
   color: var(--text-white);
   font-weight: 700;
 }
+
 .ep-overview .highlight-gold {
   color: #fcb216;
   font-weight: 600;
 }
+
 .ep-overview .highlight-orange {
   color: #e85d24;
   font-weight: 600;
 }
+
 .ep-overview .highlight-pink {
   color: #d91b57;
   font-weight: 600;
 }
+
 .ep-overview .corner-marker {
   position: absolute;
   width: 20px;
@@ -188,24 +212,28 @@
   border: 2px solid #e85d24;
   transition: all 0.3s ease;
 }
+
 .ep-overview .top-left {
   top: -2px;
   left: -2px;
   border-right: none;
   border-bottom: none;
 }
+
 .ep-overview .bottom-right {
   bottom: -2px;
   right: -2px;
   border-left: none;
   border-top: none;
 }
+
 .ep-overview .glass-pane:hover .corner-marker {
   width: 100%;
   height: 100%;
   opacity: 0.1;
   background: var(--brand-gradient);
 }
+
 .ep-overview .stats-row {
   display: flex;
   gap: 30px;
@@ -213,45 +241,55 @@
   padding-top: 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
+
 .ep-overview .stat-item {
   display: flex;
   flex-direction: column;
 }
+
 .ep-overview .stat-number {
   display: block;
   font-size: 1.8rem;
   font-weight: 800;
   color: var(--text-white);
 }
+
 .ep-overview .stat-label {
   font-size: 0.85rem;
   color: #fcb216;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
+
 @media (max-width: 991px) {
   .ep-overview .about-title {
     font-size: 2.5rem;
   }
+
   .ep-overview .glass-pane {
     padding: 30px 20px;
     margin-top: 40px;
   }
+
   .ep-overview .stats-row {
     justify-content: space-between;
     gap: 10px;
   }
 }
+
 @media (max-width: 576px) {
   .ep-overview .about-title {
     font-size: 2rem;
   }
+
   .ep-overview .about-subtitle {
     font-size: 1rem;
   }
+
   .ep-overview .stats-row {
     flex-wrap: wrap;
   }
+
   .ep-overview .stat-number {
     font-size: 1.5rem;
   }
@@ -263,11 +301,13 @@
   padding: 4rem 0;
   font-family: Poppins, sans-serif;
 }
+
 .ep-stats .stats-container {
   max-width: 1400px;
   margin: auto;
   padding: 0 2rem;
 }
+
 .ep-stats .year-selector {
   display: flex;
   justify-content: center;
@@ -275,6 +315,7 @@
   margin-bottom: 3rem;
   flex-wrap: wrap;
 }
+
 .ep-stats .year-btn {
   padding: 0.9rem 1.8rem;
   border-radius: 12px;
@@ -283,42 +324,51 @@
   color: #aaa;
   cursor: pointer;
 }
+
 .ep-stats .year-btn.active {
   background: linear-gradient(135deg, #fcb216, #e85d24);
   color: #fff;
 }
+
 .ep-stats .grid-12 {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 1.2rem;
 }
+
 .ep-stats .span-3 {
   grid-column: span 3;
 }
+
 .ep-stats .span-4 {
   grid-column: span 4;
 }
+
 .ep-stats .card {
   background: rgba(255, 255, 255, 0.05);
   border-radius: 16px;
   padding: 2rem;
 }
+
 .ep-stats .overview-number {
   font-size: 2.6rem;
   font-weight: 800;
   color: #fcb216;
   text-align: center;
 }
+
 .ep-stats .overview-label {
   text-align: center;
   margin-top: 0.4rem;
 }
+
 .ep-stats .card-title {
   font-size: 1.25rem;
   font-weight: 700;
   color: #fff;
   margin-bottom: 1.2rem;
 }
+
 .ep-stats .row-item {
   display: flex;
   justify-content: space-between;
@@ -327,31 +377,37 @@
   border-radius: 10px;
   margin-bottom: 0.8rem;
 }
+
 .ep-stats .impact-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 0.8rem;
 }
+
 .ep-stats .impact-item {
   background: rgba(255, 255, 255, 0.06);
   padding: 1rem;
   border-radius: 12px;
   text-align: center;
 }
+
 .ep-stats .impact-value {
   font-size: 1.4rem;
   font-weight: 800;
   color: #fcb216;
 }
+
 @media (max-width: 1024px) {
   .ep-stats .grid-12 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .ep-stats .span-3,
   .ep-stats .span-4 {
     grid-column: span 1;
   }
 }
+
 @media (max-width: 768px) {
   .ep-stats .grid-12 {
     grid-template-columns: 1fr;
@@ -367,11 +423,13 @@
   align-items: center;
   justify-content: center;
 }
+
 .ep-themes .themes-container {
   max-width: 1000px;
   margin: 0 auto;
   text-align: center;
 }
+
 .ep-themes .announcement-box {
   margin-top: 40px;
   background: rgba(255, 255, 255, 0.03);
@@ -386,6 +444,7 @@
   justify-content: center;
   transition: all 0.6s ease;
 }
+
 .ep-themes .animated-text {
   font-size: 3rem;
   font-weight: 800;
@@ -397,14 +456,17 @@
   opacity: 1;
   transition: opacity 0.8s ease;
 }
+
 @keyframes ep-shine {
   to {
     background-position: 200% center;
   }
 }
+
 .ep-themes .fade-out {
   opacity: 0;
 }
+
 .ep-themes .theme-video {
   width: 100%;
   border-radius: 20px;
@@ -412,10 +474,12 @@
   transform: scale(0.95);
   transition: all 1s ease;
 }
+
 .ep-themes .theme-video.show {
   opacity: 1;
   transform: scale(1);
 }
+
 @media (max-width: 768px) {
   .ep-themes .animated-text {
     font-size: 2rem;
@@ -427,10 +491,12 @@
   background: linear-gradient(135deg, #0a0a0a, #121212);
   padding: 4rem 1rem 6rem;
 }
+
 .ep-schedule .schedule-content {
   max-width: 1200px;
   margin: auto;
 }
+
 .ep-schedule .day-selector {
   display: flex;
   justify-content: center;
@@ -438,6 +504,7 @@
   margin-bottom: 3rem;
   flex-wrap: wrap;
 }
+
 .ep-schedule .day-button {
   padding: 0.9rem 2rem;
   border-radius: 12px;
@@ -448,16 +515,19 @@
   font-weight: 600;
   transition: all 0.3s ease;
 }
+
 .ep-schedule .day-button.active {
   background: linear-gradient(135deg, #e75829, #f2a03d);
   color: #fff;
   border-color: transparent;
   box-shadow: 0 8px 24px rgba(231, 88, 41, 0.3);
 }
+
 .ep-schedule .timeline {
   position: relative;
   margin-top: 2rem;
 }
+
 .ep-schedule .timeline::before {
   content: "";
   position: absolute;
@@ -465,14 +535,13 @@
   top: 0;
   bottom: 0;
   width: 3px;
-  background: linear-gradient(
-    180deg,
-    transparent,
-    rgba(231, 88, 41, 0.4),
-    transparent
-  );
+  background: linear-gradient(180deg,
+      transparent,
+      rgba(231, 88, 41, 0.4),
+      transparent);
   transform: translateX(-50%);
 }
+
 .ep-schedule .timeline-item {
   position: relative;
   display: flex;
@@ -480,12 +549,15 @@
   min-height: 100px;
   margin-bottom: 3rem;
 }
+
 .ep-schedule .timeline-item:nth-child(odd) {
   justify-content: flex-start;
 }
+
 .ep-schedule .timeline-item:nth-child(even) {
   justify-content: flex-end;
 }
+
 .ep-schedule .timeline-card {
   width: 42%;
   background: rgba(255, 255, 255, 0.04);
@@ -493,17 +565,20 @@
   border-radius: 16px;
   padding: 1.5rem 1.8rem;
 }
+
 .ep-schedule .timeline-time {
   font-size: 0.85rem;
   font-weight: 600;
   color: #ffd47c;
   margin-bottom: 0.4rem;
 }
+
 .ep-schedule .timeline-title {
   font-size: 1.1rem;
   font-weight: 600;
   color: #fff;
 }
+
 .ep-schedule .timeline-node {
   position: absolute;
   left: 50%;
@@ -520,47 +595,58 @@
   z-index: 2;
   box-shadow: 0 0 20px rgba(231, 88, 41, 0.35);
 }
+
 .ep-schedule .timeline-item:nth-child(odd) .timeline-card {
   margin-right: auto;
 }
+
 .ep-schedule .timeline-item:nth-child(even) .timeline-card {
   margin-left: auto;
 }
+
 @media (max-width: 1024px) {
   .ep-schedule .timeline::before {
     left: 28px;
     transform: none;
   }
+
   .ep-schedule .timeline-item {
     justify-content: flex-start !important;
     padding-left: 80px;
   }
+
   .ep-schedule .timeline-card {
     width: 100%;
   }
+
   .ep-schedule .timeline-node {
     left: 28px;
     transform: none;
   }
 }
+
 @media (max-width: 768px) {
   .ep-schedule .timeline-node {
     left: 30px;
     transform: none;
   }
+
   .ep-schedule .timeline-item {
     padding-left: 80px;
   }
+
   .ep-schedule .timeline-time {
     position: relative;
     left: 0;
     margin-bottom: 0.5rem;
   }
 }
+
 @media (max-width: 480px) {
   .ep-schedule .timeline-card {
     padding: 1.2rem 1.4rem;
   }
+
   .ep-schedule .timeline-title {
     font-size: 1rem;
   }
@@ -575,20 +661,24 @@
   position: relative;
   overflow: hidden;
 }
+
 .ep-winners .winners-section {
   background: linear-gradient(135deg, #0a0a0a, #121212);
 }
+
 .ep-prizes .prizes-container,
 .ep-winners .winners-container {
   max-width: 1200px;
   margin: 0 auto;
 }
+
 .ep-prizes .prizes-grid,
 .ep-winners .winners-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
 }
+
 .ep-prizes .prize-card,
 .ep-winners .winner-card {
   position: relative;
@@ -600,12 +690,14 @@
   transition: all 0.35s ease;
   backdrop-filter: blur(10px);
 }
+
 .ep-prizes .prize-card:hover,
 .ep-winners .winner-card:hover {
   transform: translateY(-8px);
   border-color: rgba(232, 93, 36, 0.5);
   box-shadow: 0 0 35px rgba(232, 93, 36, 0.2);
 }
+
 .ep-prizes .prize-badge,
 .ep-winners .winner-place {
   display: inline-block;
@@ -619,6 +711,7 @@
   text-transform: uppercase;
   margin-bottom: 1.2rem;
 }
+
 .ep-prizes .prize-rank,
 .ep-winners .winner-team {
   font-size: 1.5rem;
@@ -626,6 +719,7 @@
   color: #ffffff;
   margin-bottom: 0.5rem;
 }
+
 .ep-prizes .prize-reward,
 .ep-winners .winner-project {
   font-size: 1.1rem;
@@ -636,13 +730,16 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
 .ep-prizes .prize-perks,
 .ep-winners .winner-track {
   font-size: 0.92rem;
   color: #b0b0b0;
   line-height: 1.6;
 }
+
 @media (max-width: 992px) {
+
   .ep-prizes .prizes-grid,
   .ep-winners .winners-grid {
     grid-template-columns: 1fr;
@@ -654,11 +751,13 @@
   padding: 120px 0;
   background: linear-gradient(135deg, #0a0a0a, #121212);
 }
+
 .ep-judges .team-container {
   max-width: 1200px;
   margin: auto;
   padding: 0 2rem;
 }
+
 .ep-judges .judges-grid,
 .ep-judges .mentors-grid {
   display: flex;
@@ -667,17 +766,20 @@
   gap: 2rem;
   margin-bottom: 80px;
 }
+
 .ep-judges .section-head {
   text-align: center;
   margin-bottom: 1.8rem;
   margin-top: 1.5rem;
 }
+
 .ep-judges .section-title {
   font-size: 1.6rem;
   font-weight: 700;
   color: #ffffff;
   margin-bottom: 0.8rem;
 }
+
 .ep-judges .section-divider {
   width: 60px;
   height: 3px;
@@ -685,6 +787,7 @@
   background: linear-gradient(135deg, #e75829, #f2a03d);
   border-radius: 10px;
 }
+
 .ep-judges .team-card {
   width: 280px;
   min-height: 340px;
@@ -701,15 +804,18 @@
   position: relative;
   overflow: hidden;
 }
+
 .ep-judges .team-card.show-card {
   opacity: 1;
   transform: translateY(0);
 }
+
 .ep-judges .team-card:hover {
   transform: translateY(-10px);
   border-color: #f97316;
   box-shadow: 0 0 40px rgba(249, 115, 22, 0.4);
 }
+
 .ep-judges .team-card::before {
   content: "";
   position: absolute;
@@ -717,17 +823,17 @@
   left: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(
-    circle,
-    rgba(255, 115, 0, 0.15),
-    transparent 40%
-  );
+  background: radial-gradient(circle,
+      rgba(255, 115, 0, 0.15),
+      transparent 40%);
   opacity: 0;
   transition: 0.4s;
 }
+
 .ep-judges .team-card:hover::before {
   opacity: 1;
 }
+
 .ep-judges .team-avatar {
   width: 120px;
   height: 120px;
@@ -737,15 +843,18 @@
   margin-bottom: 1rem;
   position: relative;
 }
+
 .ep-judges .team-avatar-img {
   object-fit: cover;
 }
+
 .ep-judges .team-name {
   font-size: 1.1rem;
   font-weight: 600;
   color: white;
   text-align: center;
 }
+
 .ep-judges .team-role {
   font-size: 0.8rem;
   text-transform: uppercase;
@@ -753,17 +862,20 @@
   margin: 0.4rem 0 0.8rem;
   font-weight: 600;
 }
+
 .ep-judges .team-bio {
   font-size: 0.85rem;
   color: rgba(255, 255, 255, 0.6);
   text-align: center;
   line-height: 1.4;
 }
+
 .ep-judges .team-socials {
   margin-top: 1rem;
   position: relative;
   z-index: 2;
 }
+
 .ep-judges .social-link {
   width: 36px;
   height: 36px;
@@ -776,6 +888,7 @@
   justify-content: center;
   transition: 0.3s;
 }
+
 .ep-judges .social-link:hover {
   background: linear-gradient(135deg, #e75829, #f2a03d);
   color: white;
@@ -786,22 +899,26 @@
   padding: 5rem 0;
   background: linear-gradient(135deg, #0a0a0a, #121212);
 }
+
 .ep-teams .team-container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 2rem;
 }
+
 .ep-teams .section-head {
   text-align: center;
   margin-bottom: 1.8rem;
   margin-top: 1.5rem;
 }
+
 .ep-teams .section-title {
   font-size: 1.6rem;
   font-weight: 700;
   color: #ffffff;
   margin-bottom: 0.8rem;
 }
+
 .ep-teams .section-divider {
   width: 60px;
   height: 3px;
@@ -809,29 +926,34 @@
   background: linear-gradient(135deg, #e75829, #f2a03d);
   border-radius: 10px;
 }
+
 .ep-teams .faculty-grid {
   display: grid;
   grid-template-columns: repeat(3, 260px);
   justify-content: center;
   gap: 2rem;
 }
+
 .ep-teams .principle-grid {
   display: grid;
   grid-template-columns: 260px;
   justify-content: center;
 }
+
 .ep-teams .leads-grid {
   display: grid;
   grid-template-columns: repeat(2, 260px);
   justify-content: center;
   gap: 2rem;
 }
+
 .ep-teams .heads-grid {
   display: flex;
   justify-content: center;
   gap: 2rem;
   flex-wrap: wrap;
 }
+
 .ep-teams .team-card {
   width: 260px;
   min-height: 320px;
@@ -844,11 +966,13 @@
   padding: 1.5rem 1rem;
   transition: all 0.3s ease;
 }
+
 .ep-teams .team-card:hover {
   transform: translateY(-6px);
   border-color: rgba(231, 88, 41, 0.4);
   box-shadow: 0 0 40px rgba(231, 88, 41, 0.25);
 }
+
 .ep-teams .team-avatar {
   width: 120px;
   height: 120px;
@@ -857,29 +981,34 @@
   overflow: hidden;
   margin-bottom: 1rem;
 }
+
 .ep-teams .team-avatar-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 30%;
 }
+
 .ep-teams .team-name {
   font-size: 1.2rem;
   font-weight: 600;
   color: #fff;
 }
+
 .ep-teams .team-role {
   font-size: 0.8rem;
   text-transform: uppercase;
   color: #e75829;
   margin: 0.4rem 0 0.8rem;
 }
+
 .ep-teams .team-bio {
   font-size: 0.85rem;
   color: rgba(255, 255, 255, 0.6);
   text-align: center;
   flex-grow: 1;
 }
+
 .ep-teams .team-socials {
   display: flex;
   gap: 0.8rem;
@@ -887,6 +1016,7 @@
   margin-top: 0.8rem;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
+
 .ep-teams .social-link {
   width: 34px;
   height: 34px;
@@ -899,17 +1029,21 @@
   justify-content: center;
   transition: all 0.3s ease;
 }
+
 .ep-teams .social-link:hover {
   background: linear-gradient(135deg, #e75829, #f2a03d);
   color: #fff;
 }
+
 @media (max-width: 1024px) {
   .ep-teams .heads-grid {
     grid-template-columns: repeat(auto-fit, minmax(260px, 260px));
     justify-content: center;
   }
 }
+
 @media (max-width: 768px) {
+
   .ep-teams .principle-grid,
   .ep-teams .faculty-grid,
   .ep-teams .leads-grid,
@@ -923,6 +1057,7 @@
 .ep-sponsors * {
   box-sizing: border-box;
 }
+
 .ep-sponsors .sponsor-main-section {
   background: #0f0f0f;
   position: relative;
@@ -931,6 +1066,7 @@
   font-family: "Poppins", sans-serif;
   min-height: 100vh;
 }
+
 .ep-sponsors .orb-glow {
   position: absolute;
   width: 500px;
@@ -941,16 +1077,19 @@
   pointer-events: none;
   transition: transform 0.1s ease-out;
 }
+
 .ep-sponsors .orb-1 {
   top: -150px;
   left: -150px;
   background: #e85d24;
 }
+
 .ep-sponsors .orb-2 {
   bottom: -150px;
   right: -150px;
   background: #63205f;
 }
+
 .ep-sponsors .sponsor-container {
   max-width: 1400px;
   margin: 0 auto;
@@ -958,29 +1097,31 @@
   position: relative;
   z-index: 2;
 }
+
 .ep-sponsors .hero-section {
   text-align: center;
   margin-bottom: 4rem;
 }
+
 .ep-sponsors .gradient-text {
-  background: linear-gradient(
-    90deg,
-    #fcb216 0%,
-    #e85d24 35%,
-    #d91b57 70%,
-    #63205f 100%
-  );
+  background: linear-gradient(90deg,
+      #fcb216 0%,
+      #e85d24 35%,
+      #d91b57 70%,
+      #63205f 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   display: inline-block;
 }
+
 .ep-sponsors .cta-buttons {
   display: flex;
   justify-content: center;
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 .ep-sponsors .cta-btn {
   padding: 1rem 2.5rem;
   border-radius: 50px;
@@ -989,22 +1130,27 @@
   transition: 0.3s;
   display: inline-block;
 }
+
 .ep-sponsors .cta-primary {
   background: linear-gradient(90deg, #fcb216, #e85d24, #d91b57);
   color: #fff;
   box-shadow: 0 4px 15px rgba(232, 93, 36, 0.3);
 }
+
 .ep-sponsors .cta-primary:hover {
   transform: translateY(-3px);
 }
+
 .ep-sponsors .cta-secondary {
   border: 2px solid #e85d24;
   color: #fff;
   background: rgba(255, 255, 255, 0.05);
 }
+
 .ep-sponsors .cta-secondary:hover {
   background: #e85d24;
 }
+
 .ep-sponsors .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1012,6 +1158,7 @@
   margin-bottom: 5rem;
   margin-top: 4rem;
 }
+
 .ep-sponsors .stat-card {
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -1019,17 +1166,20 @@
   padding: 2rem;
   text-align: center;
 }
+
 .ep-sponsors .stat-number {
   font-size: 2.5rem;
   font-weight: 800;
   color: #e85d24;
   display: block;
 }
+
 .ep-sponsors .stat-label {
   font-size: 0.9rem;
   color: #b0b0b0;
   text-transform: uppercase;
 }
+
 .ep-sponsors .section-title {
   text-align: center;
   font-size: 2.4rem;
@@ -1037,12 +1187,14 @@
   margin: 5rem auto 3rem;
   color: #fff;
 }
+
 .ep-sponsors .benefits-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
   margin-bottom: 5rem;
 }
+
 .ep-sponsors .benefit-card {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -1050,32 +1202,38 @@
   padding: 2rem;
   transition: 0.3s;
 }
+
 .ep-sponsors .benefit-card:hover {
   transform: translateY(-6px);
   background: rgba(255, 255, 255, 0.06);
 }
+
 .ep-sponsors .benefit-icon {
   font-size: 2.5rem;
   display: block;
   margin-bottom: 1rem;
 }
+
 .ep-sponsors .benefit-title {
   color: #fff;
   font-weight: 700;
   margin-bottom: 0.8rem;
   font-size: 1.2rem;
 }
+
 .ep-sponsors .benefit-desc {
   color: #b0b0b0;
   font-size: 0.95rem;
   line-height: 1.5;
 }
+
 .ep-sponsors .stat-icon {
   font-size: 2rem;
   display: block;
   margin-bottom: 1rem;
   transform: scale(1.5);
 }
+
 .ep-sponsors .simple-header {
   text-align: center;
   font-size: 2rem;
@@ -1085,6 +1243,7 @@
   text-transform: capitalize;
   position: relative;
 }
+
 .ep-sponsors .simple-header::after {
   content: "";
   display: block;
@@ -1094,6 +1253,7 @@
   margin: 15px auto 0;
   border-radius: 2px;
 }
+
 .ep-sponsors .our-sponsors-grid {
   display: flex;
   justify-content: center;
@@ -1102,6 +1262,7 @@
   width: 100%;
   padding: 0 1rem;
 }
+
 .ep-sponsors .our-sponsor-card {
   width: 300px;
   display: flex;
@@ -1109,9 +1270,11 @@
   align-items: center;
   transition: transform 0.3s ease;
 }
+
 .ep-sponsors .our-sponsor-card:hover {
   transform: translateY(-5px);
 }
+
 .ep-sponsors .sponsor-role-label {
   font-size: 1rem;
   color: #e85d24;
@@ -1121,6 +1284,7 @@
   letter-spacing: 1.2px;
   text-align: center;
 }
+
 .ep-sponsors .sponsor-logo-wrapper {
   width: 100%;
   height: 180px;
@@ -1129,6 +1293,7 @@
   justify-content: center;
   position: relative;
 }
+
 .ep-sponsors .sponsor-logo-wrapper img {
   max-width: 100%;
   max-height: 100%;
@@ -1136,24 +1301,25 @@
   filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.1));
   transition: all 0.3s ease;
 }
+
 .ep-sponsors .sponsor-logo-wrapper:hover img {
   filter: drop-shadow(0 0 15px rgba(232, 93, 36, 0.5));
   transform: scale(1.1);
 }
+
 .ep-sponsors .marquee-container {
   overflow: hidden;
   width: 100%;
   margin-top: 2rem;
   position: relative;
   padding: 30px 0;
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 10%,
-    black 90%,
-    transparent
-  );
+  mask-image: linear-gradient(to right,
+      transparent,
+      black 10%,
+      black 90%,
+      transparent);
 }
+
 .ep-sponsors .marquee-track {
   display: flex;
   gap: 60px;
@@ -1161,6 +1327,7 @@
   animation: ep-marquee-scroll 30s linear infinite;
   align-items: center;
 }
+
 .ep-sponsors .marquee-item {
   width: 250px;
   height: 140px;
@@ -1169,47 +1336,59 @@
   align-items: center;
   justify-content: center;
 }
+
 .ep-sponsors .marquee-item img {
   transition: all 0.3s ease;
   opacity: 1;
   filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.1));
 }
+
 .ep-sponsors .marquee-item:hover img {
   transform: scale(1.15);
   filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
 }
+
 @keyframes ep-marquee-scroll {
   from {
     transform: translateX(0);
   }
+
   to {
     transform: translateX(-50%);
   }
 }
+
 .ep-sponsors .marquee-container:hover .marquee-track {
   animation-play-state: paused;
 }
+
 @media (max-width: 1024px) {
   .ep-sponsors .benefits-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .ep-sponsors .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 @media (max-width: 768px) {
   .ep-sponsors .section-title {
     font-size: 1.8rem;
   }
+
   .ep-sponsors .benefits-grid {
     grid-template-columns: 1fr;
   }
+
   .ep-sponsors .our-sponsor-card {
     width: 80%;
   }
+
   .ep-sponsors .sponsor-logo-wrapper {
     height: 140px;
   }
+
   .ep-sponsors .marquee-item {
     width: 180px;
     height: 100px;
@@ -1222,11 +1401,13 @@
   padding: 4rem 0;
   font-family: "Poppins", sans-serif;
 }
+
 .ep-gallery .gallery-container {
   max-width: 1400px;
   margin: auto;
   padding: 0 2rem;
 }
+
 .ep-gallery .year-selector {
   display: flex;
   justify-content: center;
@@ -1234,6 +1415,7 @@
   margin: 2.5rem 0;
   flex-wrap: wrap;
 }
+
 .ep-gallery .year-btn {
   padding: 1rem 2rem;
   background: rgba(255, 255, 255, 0.03);
@@ -1243,11 +1425,13 @@
   font-weight: 700;
   cursor: pointer;
 }
+
 .ep-gallery .year-btn.active {
   background: linear-gradient(90deg, #fcb216, #e85d24, #d91b57, #63205f);
   color: #fff;
   border: none;
 }
+
 .ep-gallery .year-info {
   text-align: center;
   margin-bottom: 2.5rem;
@@ -1257,6 +1441,7 @@
   border-radius: 14px;
   backdrop-filter: blur(10px);
 }
+
 .ep-gallery .year-theme {
   font-size: 1.6rem;
   font-weight: 700;
@@ -1264,6 +1449,7 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
 .ep-gallery .year-stats {
   display: flex;
   justify-content: center;
@@ -1271,26 +1457,31 @@
   margin-top: 1.2rem;
   flex-wrap: wrap;
 }
+
 .ep-gallery .stat-number {
   font-size: 2rem;
   font-weight: 800;
   color: #fff;
 }
+
 .ep-gallery .stat-label {
   font-size: 0.75rem;
   color: #b0b0b0;
   text-transform: uppercase;
 }
+
 .ep-gallery .day-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.2rem;
 }
+
 .ep-gallery .day-column {
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
 }
+
 .ep-gallery .immersive-card {
   position: relative;
   aspect-ratio: 1;
@@ -1298,6 +1489,7 @@
   overflow: hidden;
   transition: all 0.4s ease;
 }
+
 .ep-gallery .immersive-card::before {
   content: "";
   position: absolute;
@@ -1306,14 +1498,17 @@
   z-index: 1;
   transition: opacity 0.4s ease;
 }
+
 .ep-gallery .immersive-card:hover::before {
   opacity: 0;
 }
+
 .ep-gallery .immersive-card:hover {
   transform: scale(1.05) rotate(2deg);
   z-index: 10;
   box-shadow: 0 0 25px rgba(252, 178, 22, 0.4);
 }
+
 .ep-gallery .overlay {
   position: absolute;
   inset: 0;
@@ -1323,6 +1518,7 @@
   flex-direction: column;
   justify-content: flex-end;
 }
+
 .ep-gallery .overlay small {
   font-size: 0.65rem;
   font-weight: 800;
@@ -1330,20 +1526,24 @@
   text-transform: uppercase;
   margin-bottom: 0.4rem;
 }
+
 .ep-gallery .overlay h3 {
   font-size: 1.1rem;
   font-weight: 700;
   color: #fff;
 }
+
 .ep-gallery .overlay p {
   font-size: 0.8rem;
   color: rgba(255, 255, 255, 0.9);
 }
+
 @media (max-width: 1024px) {
   .ep-gallery .day-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 @media (max-width: 768px) {
   .ep-gallery .day-grid {
     grid-template-columns: 1fr;
