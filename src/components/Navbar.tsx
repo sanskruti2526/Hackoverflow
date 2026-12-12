@@ -168,21 +168,6 @@ const Navbar = () => {
           width: 80%;
         }
 
-        .brochure {
-          border: 2px solid #FCB216;
-          padding: 0.6rem 1.6rem;
-          border-radius: 8px;
-          color: #FCB216;
-          text-decoration: none;
-          font-weight: 700;
-          transition: 0.3s;
-        }
-
-        .brochure:hover {
-          background: linear-gradient(90deg,#FCB216,#E85D24);
-          color: #000;
-        }
-
         .hamburger {
           display: none;
           flex-direction: column;
@@ -217,7 +202,7 @@ const Navbar = () => {
         }
 
         @media (max-width: 1024px) {
-          .navbar-links, .brochure { display: none; }
+          .navbar-links { display: none; }
           .hamburger { display: flex; }
         }
       `}</style>
@@ -261,16 +246,6 @@ const Navbar = () => {
               </li>
             ))}
           </ul>
-
-          <a
-            className="brochure"
-            href="/docs/publicityBrochure.pdf"
-            download="HackOverflow Brochure.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Brochure
-          </a>
 
           <button
             className="hamburger"

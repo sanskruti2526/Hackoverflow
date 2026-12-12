@@ -49,18 +49,6 @@ export default function Hero() {
         <p className="hero-tagline">
           A 36 hour sprint of innovation, code, and collaboration.
         </p>
-
-        <div className="hero-actions">
-          <a
-            href="https://unstop.com/hackathons/hackoverflow-40-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1613166"
-            className="primary-cta"
-          >
-            Register Now
-          </a>
-          <a href="#gallery" className="secondary-cta">
-            Explore Event
-          </a>
-        </div>
       </div>
 
       <style>{`
@@ -141,43 +129,6 @@ export default function Hero() {
           color: rgba(255,255,255,0.7);
           font-size: 1rem;
           line-height: 1.6;
-        }
-
-        .hero-actions {
-          margin-top: 42px;
-          display: flex;
-          gap: 18px;
-          justify-content: center;
-          flex-wrap: wrap;
-        }
-
-        .primary-cta {
-          padding: 14px 44px;
-          border-radius: 999px;
-          background: linear-gradient(135deg,#e75829,#F2A03D);
-          color: #000;
-          font-weight: 600;
-          text-decoration: none;
-          transition: all 0.3s ease;
-          box-shadow: 0 0 30px rgba(231,88,41,0.35);
-        }
-
-        .primary-cta:hover {
-          transform: translateY(-3px);
-          box-shadow: 0 0 55px rgba(231,88,41,0.55);
-        }
-
-        .secondary-cta {
-          padding: 14px 44px;
-          border-radius: 999px;
-          border: 1px solid rgba(255,255,255,0.25);
-          color: #ffffff;
-          text-decoration: none;
-          transition: background 0.3s ease;
-        }
-
-        .secondary-cta:hover {
-          background: rgba(255,255,255,0.08);
         }
 
         @media (max-width: 480px) {
