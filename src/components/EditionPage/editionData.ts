@@ -1,4 +1,5 @@
 export type YearKey = "1.0" | "2.0" | "3.0";
+export type GalleryYearKey = "1.0" | "2.0" | "3.0" | "4.0";
 
 /* ---------------- STATISTICS DATA (01 OVERVIEW AND STATS) ---------------- */
 export interface StatsCategory {
@@ -595,6 +596,7 @@ export interface Memory {
   time: string;
   image: string;
   color: string;
+  featured?: boolean;
 }
 
 export interface GalleryYearData {
@@ -609,7 +611,7 @@ export interface GalleryYearData {
   memories: Memory[];
 }
 
-export const galleryData: Record<YearKey, GalleryYearData> = {
+export const galleryData: Record<GalleryYearKey, GalleryYearData> = {
   "1.0": {
     year: "2023",
     title: "HackOverflow 1.0",
@@ -650,6 +652,79 @@ export const galleryData: Record<YearKey, GalleryYearData> = {
       { id: 16, day: 1, title: "Coding sprint", desc: "Insights from tech giants", time: "Day 1 - Evening", image: "/images/HO 3.0/3.4.JPG", color: "#E85D24" },
       { id: 17, day: 2, title: "Night of fun", desc: "Not just coding but also fun", time: "Day 2 - Night", image: "/images/HO 3.0/3.5.JPG", color: "#63205F" },
       { id: 18, day: 3, title: "Winner Announcement", desc: "A celebration of innovation and spirit", time: "Day 3 - Afternoon", image: "/images/HO 3.0/3.6.JPG", color: "#E85D24" },
+    ],
+  },
+  "4.0": {
+    year: "2026",
+    title: "HackOverflow 4.0",
+    theme: "Build The Future",
+    stats: { participants: "250+", projects: "75+", hours: 36 },
+    memories: [
+      // Day 1 (20 chronological photos: Check-in -> Banner Reveal -> Auditorium -> Labs)
+      { id: 101, day: 1, title: "Campus Arrival", desc: "Hackers arriving at the PHCET campus gate", time: "Day 1 - 10:30 AM", image: "/images/HO 4.0/Day 1/01.jpg", color: "#FCB216" },
+      { id: 102, day: 1, title: "Team Check-In", desc: "First teams stepping onto campus", time: "Day 1 - 10:35 AM", image: "/images/HO 4.0/Day 1/02.jpg", color: "#E85D24" },
+      { id: 103, day: 1, title: "Registration Desk Setup", desc: "Organizing crew preparing for check-in", time: "Day 1 - 10:50 AM", image: "/images/HO 4.0/Day 1/03.jpg", color: "#D91B57" },
+      { id: 104, day: 1, title: "Welcome Kits Ready", desc: "Official HackOverflow 4.0 swag bags lined up", time: "Day 1 - 11:00 AM", image: "/images/HO 4.0/Day 1/04.jpg", color: "#FCB216" },
+      { id: 105, day: 1, title: "Registration Queue", desc: "Participants completing check-in formalities", time: "Day 1 - 11:30 AM", image: "/images/HO 4.0/Day 1/05.jpg", color: "#E85D24" },
+      { id: 106, day: 1, title: "Outstation Teams", desc: "Hackers arriving with luggage for the 36-hour sprint", time: "Day 1 - 11:35 AM", image: "/images/HO 4.0/Day 1/06.jpg", color: "#63205F" },
+      { id: 107, day: 1, title: "Checked In & Ready", desc: "Participants receiving official welcome kits", time: "Day 1 - 11:40 AM", image: "/images/HO 4.0/Day 1/07.jpg", color: "#FCB216" },
+      { id: 108, day: 1, title: "Squad Arrivals", desc: "Teams gearing up for three days of building", time: "Day 1 - 12:15 PM", image: "/images/HO 4.0/Day 1/08.jpg", color: "#E85D24" },
+      { id: 109, day: 1, title: "Attendee Passes", desc: "Official HackOverflow 4.0 lanyards and badges", time: "Day 1 - 12:30 PM", image: "/images/HO 4.0/Day 1/09.jpg", color: "#D91B57" },
+      { id: 110, day: 1, title: "Pre-Reveal Gathering", desc: "Hackers gathering on the turf before the banner reveal", time: "Day 1 - 1:00 PM", image: "/images/HO 4.0/Day 1/10.jpg", color: "#FCB216" },
+      { id: 111, day: 1, title: "Faculty & Guests", desc: "Dignitaries seated for the grand banner reveal", time: "Day 1 - 1:10 PM", image: "/images/HO 4.0/Day 1/11.jpg", color: "#E85D24" },
+      { id: 112, day: 1, title: "Capturing the Moment", desc: "Crowd cheering as the banner drops", time: "Day 1 - 1:15 PM", image: "/images/HO 4.0/Day 1/12.jpg", color: "#D91B57" },
+      { id: 113, day: 1, title: "Banner Reveal", desc: "HackOverflow 4.0 officially unveiled", time: "Day 1 - 1:20 PM", image: "/images/HO 4.0/Day 1/13.jpg", color: "#FCB216", featured: true },
+      { id: 114, day: 1, title: "Inaugural Lamp Lighting", desc: "Opening Ceremony begins in the Auditorium", time: "Day 1 - 2:00 PM", image: "/images/HO 4.0/Day 1/14.jpg", color: "#E85D24" },
+      { id: 115, day: 1, title: "Cultural Welcome", desc: "Traditional dance performance at Opening Ceremony", time: "Day 1 - 2:15 PM", image: "/images/HO 4.0/Day 1/15.jpg", color: "#D91B57" },
+      { id: 116, day: 1, title: "Auditorium Crowd", desc: "Participants seated for orientation & keynote", time: "Day 1 - 2:30 PM", image: "/images/HO 4.0/Day 1/16.jpg", color: "#63205F" },
+      { id: 117, day: 1, title: "Guest Felicitation", desc: "Honoring industry partners and guests on stage", time: "Day 1 - 3:00 PM", image: "/images/HO 4.0/Day 1/17.jpg", color: "#FCB216" },
+      { id: 118, day: 1, title: "Keynote Address", desc: "Judge Prasad Sawant inspiring the participants", time: "Day 1 - 3:30 PM", image: "/images/HO 4.0/Day 1/18.jpg", color: "#E85D24" },
+      { id: 119, day: 1, title: "Into the Labs", desc: "Teams settled at workstations as coding begins", time: "Day 1 - 5:00 PM", image: "/images/HO 4.0/Day 1/19.jpg", color: "#D91B57", featured: true },
+      { id: 120, day: 1, title: "Hardware & Code Setup", desc: "First evening of building prototypes in the labs", time: "Day 1 - 6:00 PM", image: "/images/HO 4.0/Day 1/20.jpg", color: "#63205F" },
+
+      // Day 2 (20 chronological photos: Morning Coding -> Judging & Mentoring -> Jamming Night -> Group Photo)
+      { id: 201, day: 2, title: "Morning Sprint", desc: "Teams collaborating on Day 2 architecture", time: "Day 2 - Morning", image: "/images/HO 4.0/Day 2/01.jpg", color: "#FCB216" },
+      { id: 202, day: 2, title: "Lab Mentoring", desc: "Hands-on guidance during the coding sprint", time: "Day 2 - Morning", image: "/images/HO 4.0/Day 2/02.jpg", color: "#E85D24", featured: true },
+      { id: 203, day: 2, title: "Building Prototypes", desc: "Ideas turning into working code", time: "Day 2 - Midday", image: "/images/HO 4.0/Day 2/03.jpg", color: "#D91B57" },
+      { id: 204, day: 2, title: "Hardware Hacking", desc: "Soldering circuits and wiring IoT sensors", time: "Day 2 - Midday", image: "/images/HO 4.0/Day 2/04.jpg", color: "#FCB216" },
+      { id: 205, day: 2, title: "Workstation Progress", desc: "Agroseva project taking shape in the lab", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/05.jpg", color: "#E85D24" },
+      { id: 206, day: 2, title: "Judging Round 1", desc: "Evaluators reviewing early prototypes", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/06.jpg", color: "#D91B57" },
+      { id: 207, day: 2, title: "Team 49 Review", desc: "Deep-dive technical feedback in the lab", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/07.jpg", color: "#63205F" },
+      { id: 208, day: 2, title: "Faculty Walkthrough", desc: "Principal and faculty touring the hackathon labs", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/08.jpg", color: "#FCB216" },
+      { id: 209, day: 2, title: "Connecting with Hackers", desc: "Faculty interacting with building teams", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/09.jpg", color: "#E85D24" },
+      { id: 210, day: 2, title: "High Spirits", desc: "Teams keeping the energy high mid-hackathon", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/10.jpg", color: "#D91B57" },
+      { id: 211, day: 2, title: "Hardware Demo", desc: "Showcasing live robotics & hardware builds", time: "Day 2 - Afternoon", image: "/images/HO 4.0/Day 2/11.jpg", color: "#FCB216" },
+      { id: 212, day: 2, title: "Faculty & Organizers", desc: "The team behind HackOverflow 4.0", time: "Day 2 - Evening", image: "/images/HO 4.0/Day 2/12.jpg", color: "#E85D24" },
+      { id: 213, day: 2, title: "Mentor Panel", desc: "Judges and mentors exchanging insights", time: "Day 2 - Evening", image: "/images/HO 4.0/Day 2/13.jpg", color: "#D91B57" },
+      { id: 214, day: 2, title: "Mentoring Feedback", desc: "Refining product pitches with mentors", time: "Day 2 - Evening", image: "/images/HO 4.0/Day 2/14.jpg", color: "#63205F" },
+      { id: 215, day: 2, title: "Evening Strategy", desc: "Teams planning the final overnight push", time: "Day 2 - Evening", image: "/images/HO 4.0/Day 2/15.jpg", color: "#FCB216" },
+      { id: 216, day: 2, title: "Jamming Session", desc: "Unwinding with acoustic music at the 4.0 tent", time: "Day 2 - Night", image: "/images/HO 4.0/Day 2/16.jpg", color: "#E85D24", featured: true },
+      { id: 217, day: 2, title: "Night Under Lights", desc: "Open-air performances lighting up the campus", time: "Day 2 - Night", image: "/images/HO 4.0/Day 2/17.jpg", color: "#D91B57" },
+      { id: 218, day: 2, title: "Spotlight Stage", desc: "Midnight music and community energy", time: "Day 2 - Night", image: "/images/HO 4.0/Day 2/18.jpg", color: "#FCB216" },
+      { id: 219, day: 2, title: "Late-Night Vibes", desc: "Conversations and camaraderie after midnight", time: "Day 2 - Late Night", image: "/images/HO 4.0/Day 2/19.jpg", color: "#63205F" },
+      { id: 220, day: 2, title: "HackOverflow Family", desc: "Group celebration at the HackOverflow 4.0 tent", time: "Day 2 - Late Night", image: "/images/HO 4.0/Day 2/20.jpg", color: "#E85D24" },
+
+      // Day 3 (20 chronological photos: Final Judging -> Stage Presentations -> Closing Ceremony -> Winners)
+      { id: 301, day: 3, title: "Final Round Judging", desc: "Judges evaluating completed projects in the labs", time: "Day 3 - Morning", image: "/images/HO 4.0/Day 3/01.jpg", color: "#FCB216" },
+      { id: 302, day: 3, title: "Lab Prototype Pitch", desc: "Teams demonstrating final builds to evaluators", time: "Day 3 - Morning", image: "/images/HO 4.0/Day 3/02.jpg", color: "#E85D24" },
+      { id: 303, day: 3, title: "Finalist Feedback", desc: "Mentors and judges wrapping up round three", time: "Day 3 - Morning", image: "/images/HO 4.0/Day 3/03.jpg", color: "#D91B57" },
+      { id: 304, day: 3, title: "Jury Evaluation", desc: "Judge Nikita Gandhi reviewing finalist solutions", time: "Day 3 - Morning", image: "/images/HO 4.0/Day 3/04.jpg", color: "#FCB216" },
+      { id: 305, day: 3, title: "Grand Finale Pitches", desc: "Top teams presenting on the Auditorium stage", time: "Day 3 - Afternoon", image: "/images/HO 4.0/Day 3/05.jpg", color: "#E85D24", featured: true },
+      { id: 306, day: 3, title: "Stage Presentation", desc: "Finalists pitching solutions to the jury", time: "Day 3 - Afternoon", image: "/images/HO 4.0/Day 3/06.jpg", color: "#D91B57" },
+      { id: 307, day: 3, title: "Live Hardware Demo", desc: "Wearable smart-tech prototype live on stage", time: "Day 3 - Afternoon", image: "/images/HO 4.0/Day 3/07.jpg", color: "#FCB216" },
+      { id: 308, day: 3, title: "Jury Panel", desc: "Judges scoring innovation, impact, and execution", time: "Day 3 - Afternoon", image: "/images/HO 4.0/Day 3/08.jpg", color: "#E85D24" },
+      { id: 309, day: 3, title: "Leadership Watching", desc: "Principal and faculty witnessing the finale pitches", time: "Day 3 - Afternoon", image: "/images/HO 4.0/Day 3/09.jpg", color: "#63205F" },
+      { id: 310, day: 3, title: "Finale Audience", desc: "Participants cheering on the top finalists", time: "Day 3 - Afternoon", image: "/images/HO 4.0/Day 3/10.jpg", color: "#FCB216" },
+      { id: 311, day: 3, title: "Judge Keynote", desc: "Nikita Gandhi sharing closing remarks", time: "Day 3 - Closing", image: "/images/HO 4.0/Day 3/11.jpg", color: "#E85D24" },
+      { id: 312, day: 3, title: "Closing Address", desc: "Prasad Sawant commending the winning builds", time: "Day 3 - Closing", image: "/images/HO 4.0/Day 3/12.jpg", color: "#D91B57" },
+      { id: 313, day: 3, title: "Valedictory Speech", desc: "Principal Dr. Jagdish Bakal addressing the hall", time: "Day 3 - Closing", image: "/images/HO 4.0/Day 3/13.jpg", color: "#FCB216" },
+      { id: 314, day: 3, title: "Honoring the Jury", desc: "Felicitating our esteemed judges on stage", time: "Day 3 - Closing", image: "/images/HO 4.0/Day 3/14.jpg", color: "#E85D24" },
+      { id: 315, day: 3, title: "Consolation Prize", desc: "Recognizing standout innovation on stage", time: "Day 3 - Awards", image: "/images/HO 4.0/Day 3/15.jpg", color: "#D91B57" },
+      { id: 316, day: 3, title: "2nd Runner-Up", desc: "Winners receiving their prize cheque on stage", time: "Day 3 - Awards", image: "/images/HO 4.0/Day 3/16.jpg", color: "#FCB216" },
+      { id: 317, day: 3, title: "1st Runner-Up", desc: "Team Pixel celebrating their runner-up finish", time: "Day 3 - Awards", image: "/images/HO 4.0/Day 3/17.jpg", color: "#E85D24" },
+      { id: 318, day: 3, title: "Grand Champions", desc: "Team Dreamers lifting the HackOverflow 4.0 trophy", time: "Day 3 - Awards", image: "/images/HO 4.0/Day 3/18.jpg", color: "#FCB216", featured: true },
+      { id: 319, day: 3, title: "Winner Celebration", desc: "Champions celebrating with their ₹35,000 cheque", time: "Day 3 - Finale", image: "/images/HO 4.0/Day 3/19.jpg", color: "#D91B57" },
+      { id: 320, day: 3, title: "HackOverflow 4.0 Winners", desc: "All winning teams together on the grand stage", time: "Day 3 - Finale", image: "/images/HO 4.0/Day 3/20.jpg", color: "#E85D24" },
     ],
   },
 };

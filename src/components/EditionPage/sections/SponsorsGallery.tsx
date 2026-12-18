@@ -11,14 +11,15 @@ import {
   sponsorStatsData,
   sponsorBenefitsData,
   galleryData,
-  YearKey,
+  GalleryYearKey,
   GalleryDay,
 } from "../editionData";
 
 export default function SponsorsGallery() {
   const [cursorPos, setCursorPos] = useState({ x: 0, y: 0 });
   const [hoveredBenefit, setHoveredBenefit] = useState<number | null>(null);
-  const [selectedYear, setSelectedYear] = useState<YearKey>("3.0");
+  const [selectedYear, setSelectedYear] = useState<GalleryYearKey>("4.0");
+  const [showAll40, setShowAll40] = useState(false);
 
   useEffect(() => {
     AOS.init({ duration: 900 });
@@ -30,7 +31,10 @@ export default function SponsorsGallery() {
 
   const currentGallery = galleryData[selectedYear];
   const days: GalleryDay[] = [1, 2, 3];
-  const memories = currentGallery.memories;
+  const memories =
+    selectedYear === "4.0" && !showAll40
+      ? currentGallery.memories.filter((m) => m.featured)
+      : currentGallery.memories;
 
   return (
     <section id="sponsors-gallery">
@@ -171,11 +175,14 @@ export default function SponsorsGallery() {
             />
 
             <div className="year-selector">
-              {(["1.0", "2.0", "3.0"] as YearKey[]).map((year) => (
+              {(["1.0", "2.0", "3.0", "4.0"] as GalleryYearKey[]).map((year) => (
                 <button
                   key={year}
                   className={`year-btn ${selectedYear === year ? "active" : ""}`}
-                  onClick={() => setSelectedYear(year)}
+                  onClick={() => {
+                    setSelectedYear(year);
+                    setShowAll40(false);
+                  }}
                 >
                   HackOverflow {year}
                   <div style={{ fontSize: "0.7rem", opacity: 0.8 }}>
@@ -238,6 +245,19 @@ export default function SponsorsGallery() {
                 </div>
               ))}
             </div>
+
+            {selectedYear === "4.0" && (
+              <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
+                <button
+                  className="year-btn active"
+                  onClick={() => setShowAll40((prev) => !prev)}
+                >
+                  {showAll40
+                    ? "Show Highlights (6 Photos)"
+                    : "View All 60 Timeline Photos (20 per Day)"}
+                </button>
+              </div>
+            )}
           </div>
         </div>
       </div>
