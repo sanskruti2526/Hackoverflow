@@ -12,7 +12,7 @@ export default function Prizes() {
             badge="Rewards"
             title="Exciting"
             gradientText="Prizes"
-            subtitle="Compete for a ₹100000+ prize pool, exclusive swags, and recognition"
+            subtitle="Compete for a ₹2,00,000+ prize pool, exclusive swags, and recognition"
           />
 
           <div className="prizes-grid">

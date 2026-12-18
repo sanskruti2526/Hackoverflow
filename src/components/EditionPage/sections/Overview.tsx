@@ -77,7 +77,7 @@ export default function Overview() {
                       <span className="stat-label">Non-Stop</span>
                     </div>
                     <div className="stat-item">
-                      <span className="stat-number">₹100000+</span>
+                      <span className="stat-number">₹2,00,000+</span>
                       <span className="stat-label">Prize Pool</span>
                     </div>
                     <div className="stat-item">

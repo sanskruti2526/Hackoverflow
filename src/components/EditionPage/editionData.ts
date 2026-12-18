@@ -174,22 +174,22 @@ export const prizeTiers: PrizeTier[] = [
   {
     rank: "1st Place",
     badge: "🏆 Winner",
-    reward: "Grand Prize",
-    perks: "Cash prize from the ₹100000+ prize pool, trophy, certificates & swags.",
+    reward: "₹35,000",
+    perks: "Cash prize of ₹35,000 from the ₹2,00,000+ prize pool, trophy, certificates & swags.",
     accent: "#FCB216",
   },
   {
     rank: "2nd Place",
     badge: "🥈 1st Runner Up",
-    reward: "Runner-Up Prize",
-    perks: "Cash prize, trophy, certificates & exclusive HackOverflow goodies.",
+    reward: "₹25,000",
+    perks: "Cash prize of ₹25,000, trophy, certificates & exclusive HackOverflow goodies.",
     accent: "#E85D24",
   },
   {
     rank: "3rd Place",
     badge: "🥉 2nd Runner Up",
-    reward: "Track & Merit Prize",
-    perks: "Cash prize, trophy, certificates & sponsor swags for top innovators.",
+    reward: "₹15,000",
+    perks: "Cash prize of ₹15,000, trophy, certificates & sponsor swags for top innovators.",
     accent: "#D91B57",
   },
 ];
@@ -197,32 +197,58 @@ export const prizeTiers: PrizeTier[] = [
 export interface WinnerEntry {
   place: string;
   team: string;
-  project: string;
-  track: string;
+  college: string;
+  members: string[];
   accent: string;
 }
 
 export const winnersList: WinnerEntry[] = [
   {
-    place: "1st Place",
-    team: "To Be Announced",
-    project: "HackOverflow 4.0 Grand Finale",
-    track: "Overall Winner",
+    place: "Winners",
+    team: "Team Dreamers",
+    college: "VIT, Pune",
+    members: [
+      "Yash Sandip Mahajan",
+      "Laxmikant Kadam",
+      "Devendra Jadhav",
+      "Aaditya Mahajan",
+    ],
     accent: "#FCB216",
   },
   {
-    place: "2nd Place",
-    team: "To Be Announced",
-    project: "HackOverflow 4.0 Grand Finale",
-    track: "First Runner Up",
+    place: "First Runner Up",
+    team: "Pixel Pirates",
+    college: "Mumbai University",
+    members: [
+      "Sagar Mane",
+      "Sarvesh Niteen Bhartu",
+      "Ramnarayan Maurya",
+    ],
     accent: "#E85D24",
   },
   {
-    place: "3rd Place",
-    team: "To Be Announced",
-    project: "HackOverflow 4.0 Grand Finale",
-    track: "Second Runner Up",
+    place: "Second Runner Up",
+    team: "Team Areion",
+    college: "Lokmanya Tilak College of Engineering, Navi Mumbai",
+    members: [
+      "Aaditya Dubey",
+      "Pranay Nair",
+      "Shrey Gadhave",
+      "Dheeraj Yadav",
+    ],
     accent: "#D91B57",
+  },
+  {
+    place: "Consolation",
+    team: "UNFAZED",
+    college: "Pillai HOC College Of Engineering, Rasayani",
+    members: [
+      "Devashish Sharma",
+      "Aryan Singh",
+      "Pranay Pelepkar",
+      "Yash Tambe",
+    ],
+    accent: "#F2A03D",
   },
 ];
 
@@ -657,7 +683,7 @@ export const galleryData: Record<GalleryYearKey, GalleryYearData> = {
   "4.0": {
     year: "2026",
     title: "HackOverflow 4.0",
-    theme: "Build The Future",
+    theme: "Urban to Global",
     stats: { participants: "250+", projects: "75+", hours: 36 },
     memories: [
       // Day 1 (20 chronological photos: Check-in -> Banner Reveal -> Auditorium -> Labs)

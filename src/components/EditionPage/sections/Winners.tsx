@@ -10,9 +10,9 @@ export default function Winners() {
         <div className="winners-container">
           <SectionHeader
             badge="Hall of Fame"
-            title="HackOverflow"
+            title="HackOverflow 4.0"
             gradientText="Winners"
-            subtitle="Celebrating the innovators and champions of HackOverflow"
+            subtitle="Celebrating the winning teams of HackOverflow 4.0 (11th – 13th March 2026)"
           />
 
           <div className="winners-grid">
@@ -28,8 +28,14 @@ export default function Winners() {
                   {winner.place}
                 </span>
                 <h3 className="winner-team">{winner.team}</h3>
-                <div className="winner-project">{winner.project}</div>
-                <p className="winner-track">{winner.track}</p>
+                <div className="winner-project">{winner.college}</div>
+                <ul className="winner-members">
+                  {winner.members.map((member) => (
+                    <li key={member} className="winner-member-pill">
+                      {member}
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
